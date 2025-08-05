@@ -1,0 +1,17 @@
+bot:
+  name: ${BOT_NAME}
+  token: ${BOT_TOKEN}
+
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bot_db
+    username: admin
+    password: admin
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
